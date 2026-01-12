@@ -11,7 +11,7 @@
     </button>
 
     <h1 class="text-3xl font-bold mb-6 text-center text-gray-800">
-      Responsive Modal Table
+      Mobile / Desktop Table
     </h1>
 
     <!-- SEARCH -->
@@ -190,7 +190,7 @@ const visiblePages = computed(() => {
   const delta = 2
   const total = totalPages.value
   const current = currentPage.value
-
+ 
   pages.push(1)
   if (current - delta > 2) pages.push('...')
   for (let i = Math.max(2, current - delta); i <= Math.min(total - 1, current + delta); i++) {
